@@ -1,0 +1,3 @@
+2026-03-13 21:21:01,115 - INFO - Order placed: {}
+2026-03-13 21:31:33,533 - ERROR - API Error: APIError(code=-2014): API-key format invalid.
+2026-03-13 21:47:25,753 - INFO - Order placed: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'orderId': 862326, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': 'market price'}
